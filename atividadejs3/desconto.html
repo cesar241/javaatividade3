@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h3>Suplementes Tops</h3>
+        <nav>
+         <a href="index.html">inicio</a>
+        <a href="idade.html">idade</a>
+        <a href="login.html">login</a>
+        <a href="desconto.html">desconto</a>
+        <a href="avaliacao.html">avaliação</a>
+        </nav>
+    </header>
+
+    <main>
+       <div class="quadradocinza3">
+    <h2>Desconto</h2>
+    <label for="valor">Qual o valor do produto:</label>
+    <input type="number" id="valor" placeholder="Digite o valor do produto">
+    <p id="errovalor"></p> <label for="vip">É cliente VIP?</label>
+    <input type="text" id="vip" placeholder="Digite 'sim' ou 'não'">
+    <p id="errovip"></p>
+
+    <label for="cupom">Possui cupom de desconto?</label>
+    <input type="text" id="cupom" placeholder="Digite 'sim' ou 'não'">
+    <p id="errorCupom"></p>
+    <p id="resultado"></p> <button onclick="calcularDesconto()">Calcular Desconto</button>
+</div>
+           
+            
+        </main>
+            <script src="script.js"></script>
+    </body>
+</html>
